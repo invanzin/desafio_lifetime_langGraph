@@ -1,0 +1,25 @@
+# Dependências para testes
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+pytest-xdist>=3.3.0
+
+# Testes de API
+httpx>=0.24.0
+fastapi[all]>=0.104.0
+
+# Mocks e fixtures
+factory-boy>=3.3.0
+faker>=19.0.0
+
+# Utilitários de teste
+freezegun>=1.2.0
+responses>=0.23.0
+
+# Análise de código
+flake8>=6.0.0
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.5.0
+
